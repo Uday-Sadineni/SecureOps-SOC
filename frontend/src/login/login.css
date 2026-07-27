@@ -1,0 +1,108 @@
+.login-page {
+    background: #0a0a14;
+    height: 100vh;
+    overflow-y: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-heading-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.login-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #a78bfa, #38bdf8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 900;
+    padding-top: 4px;
+    color: #0c0c1a;
+    font-family: "syne", sans-serif;
+}
+
+.login-heading {
+    margin-top: 12px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.login-line {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.login-main-wrap {
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 12px;
+    flex-direction: column;
+    padding: 24px;
+    margin-top: 12px;
+    gap: 12px;
+    min-width: 300px;
+}
+
+.labels {
+    display: flex;
+    flex-direction: column;
+    margin-top: 4px;
+    color: #6b7280;
+    font-weight: 700;
+}
+
+.email {
+    font-size: 10px;
+}
+
+.input-email {
+    padding: 14px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+    margin-top: 6px;
+    color: white;
+    background-color: #302f30;
+}
+
+.submit {
+    background-color: #a785ff;
+    padding: 14px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.login-content-wrap {
+    display: flex;
+    margin-top: 12px;
+    color: #6b7280;
+    font-family: sans-serif;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+}

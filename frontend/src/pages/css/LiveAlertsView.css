@@ -1,0 +1,48 @@
+.mainpage-alerts {
+    overflow-y: auto;
+    padding: 24px 24px;
+}
+
+.heading-wrap {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 12px;
+}
+
+.live-alerts {
+    font-size: 24px;
+    font-weight: 800;
+    color: #f0f0f5;
+    gap: 10px;
+}
+
+.filter-wrap {
+    display: flex;
+    gap: 10px;
+    padding: 6px;
+}
+
+.btns {
+    background-color: transparent;
+    color: #6b7280;
+    border: 1px solid;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-family: "Share Tech Mono", monospace;
+}
+.btns1 {
+    background-color: rgba(167, 139, 250, 0.15);
+    border-color: #a78bfa;
+    color: #a78bfa;
+    border: 1px solid;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-family: "Share Tech Mono", monospace;
+}
+
+.alerts {
+    width: 100%;
+    margin-top: 24px;
+    color: #6b7280;
+}

@@ -1,0 +1,12 @@
+.window {
+    position: relative;
+}
+
+.sidebar {
+    position: absolute;
+}
+
+.Live-alerts {
+    position: absolute;
+    left: 250px;
+}

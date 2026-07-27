@@ -1,0 +1,23 @@
+.cards {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 24vw);
+    grid-template-rows: repeat(3, 0.5fr);
+    gap: 16px;
+}
+.bars {
+    display: flex;
+    gap: 10vh;
+}
+
+.recent-alerts {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+}
+.recent {
+    font-weight: 600;
+}
+.recent-wrap {
+    color: #6b7280;
+}

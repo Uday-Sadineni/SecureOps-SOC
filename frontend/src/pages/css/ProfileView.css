@@ -1,0 +1,122 @@
+.soc-profile {
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 24px;
+}
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    max-width: 50vw;
+    width: 100%;
+    margin: 24px;
+    padding: 28px 32px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(167, 139, 250, 0.22);
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.profile-image-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.soc-img {
+    width: 10vw;
+    height: 10vw;
+    border-radius: 50%;
+    background: url(https://static.vecteezy.com/system/resources/previews/077/894/991/non_2x/minimalist-style-round-cyberpunk-avatar-with-hoodie-design-for-profile-icon-vector.jpg);
+    border: 3px solid rgba(255, 255, 255, 0.12);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 15vw;
+    box-shadow:
+        0 0 18px rgba(91, 110, 255, 0.35),
+        inset 0 0 20px rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.soc-name {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: "Syne", sans-serif;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.soc-role {
+    width: max-content;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: rgba(57, 217, 138, 0.15);
+    border: 1px solid rgba(57, 217, 138, 0.35);
+    color: #39d98a;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.profile-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.08);
+    margin: 8px 0;
+}
+
+.profile-detail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #8d99ae;
+}
+
+.profile-detail span {
+    color: #8d99ae;
+    font-weight: 500;
+    min-width: 80px;
+}
+
+.profile-detail p {
+    margin: 0;
+    color: #8d99ae;
+    font-weight: 500;
+    text-align: right;
+    word-break: break-word;
+}
+
+.soc-id,
+.soc-mail,
+.soc-shift {
+    display: none;
+}
+
+.soc-stats {
+    align-items: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.soc-stat-cards {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.soc-logs {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}

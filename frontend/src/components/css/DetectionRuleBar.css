@@ -1,0 +1,26 @@
+.detection-bar {
+    margin-top: 10px;
+    display: flex;
+    width: calc(80vw - 100px);
+    justify-content: space-between;
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    background-color: rgba(255, 255, 255, 0.03);
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    align-items: center;
+}
+
+.btn-edit {
+    border: none;
+    background: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-ed {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}

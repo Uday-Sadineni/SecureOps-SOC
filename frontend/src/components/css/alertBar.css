@@ -1,0 +1,46 @@
+.alertbar {
+    width: calc(80vw - 100px);
+    justify-content: space-between;
+    margin-top: 10px;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.03);
+    flex-direction: row;
+    align-items: center;
+    padding: 16px 20px;
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 12px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.alertbar:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+.alertnum {
+    font-size: 13px;
+    color: #a78bfa;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.alerttype {
+    font-size: 15px;
+    font-weight: 600;
+    color: #f0f0f5;
+    font-family: "syne", sans-serif;
+}
+
+.need-gap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.isopen,
+.timestamp {
+    font-size: 13px;
+    font-family:
+        "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+        Arial, sans-serif;
+}

@@ -1,0 +1,81 @@
+.statusBar {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 12px 16px;
+    border-radius: 14px;
+    margin-top: -30px;
+    width: 35%;
+}
+
+.stat-tit {
+    font-size: 11px;
+    color: #6b7280;
+    letter-spacing: 1.5px;
+    margin-top: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.stat-progressbar {
+    display: flex;
+    width: 90%;
+    gap: 4px;
+    margin-left: 10px;
+}
+
+.done {
+    background-color: #39d98a;
+    border-radius: 10px 0px 0px 10px;
+    height: 14px;
+}
+
+.undone {
+    background-color: #ff3b6b;
+    border-radius: 0px 10px 10px 0px;
+    height: 14px;
+}
+
+.stat-des {
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.stat-done-set {
+    margin-top: 14px;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+    align-items: center;
+    display: flex;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+.stat-undone-set {
+    margin-top: 14px;
+    justify-content: space-between;
+    font-size: 14px;
+    text-transform: uppercase;
+    gap: 10px;
+    align-items: center;
+    display: flex;
+    color: #6b7280;
+}
+.stat-done-box {
+    background-color: #39d98a;
+    height: 14px;
+    width: 14px;
+    border-radius: 4px;
+}
+
+.stat-undone-box {
+    background-color: #ff3b6b;
+    height: 14px;
+    width: 14px;
+    border-radius: 4px;
+}

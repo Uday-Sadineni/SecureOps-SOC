@@ -1,0 +1,108 @@
+.man-cards {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 24vw);
+    grid-template-rows: repeat(1, 0.5fr);
+    gap: 16px;
+}
+
+.rules-wrap {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.add-rule {
+    width: max-content;
+    margin-top: 6px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #6b7280;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.rule-name {
+    width: 50%;
+    min-height: 30px;
+    resize: vertical;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 15px;
+    background: #242b36;
+    color: white;
+    border: 1px solid #3b4656;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.25s;
+}
+.rule-name:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.rule-name::placeholder {
+    color: #94a3b8;
+}
+
+.rule-des {
+    width: 50%;
+    margin-top: 10px;
+    min-height: 130px;
+    resize: vertical;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 15px;
+    background: #242b36;
+    color: white;
+    border: 1px solid #3b4656;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.25s;
+}
+
+.rule-des:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.rule-des::placeholder {
+    color: #94a3b8;
+}
+
+.rule-btn {
+    width: max-content;
+    padding: 5px 12px;
+    background: none;
+    cursor: pointer;
+    border: none;
+    color: #6b7280;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+.rule-submit {
+    width: max-content;
+    margin-top: 8px;
+    padding: 5px 12px;
+    cursor: pointer;
+    border-radius: 20px;
+    background: rgba(157, 117, 138, 0.15);
+    border: 1px solid #a78bfa;
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.btn-div {
+    width: 50%;
+    align-items: center;
+    text-align: right;
+}
